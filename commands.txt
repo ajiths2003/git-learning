@@ -1,0 +1,33 @@
+git init
+
+Creates a Git repository.
+
+-------------------------
+
+git status
+
+Shows current changes.
+
+-------------------------
+
+git add .
+
+Stages all files.
+
+-------------------------
+
+git commit -m "message"
+
+Saves changes.
+
+-------------------------
+
+git push
+
+Uploads code to GitHub.
+
+-------------------------
+
+git pull
+
+Downloads latest code.
